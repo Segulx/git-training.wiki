@@ -1,5 +1,3 @@
-# Welcome To Home!
-
 This is my Git Training Repository.
 
 That is all.
